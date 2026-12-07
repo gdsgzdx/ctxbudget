@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 412" width="860" height="412" role="img" aria-label="ctxbudget terminal demo showing over-budget detection and clean pass">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 13px; white-space: pre; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #9ca3af; }
+      .small { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; }
+    </style>
+  </defs>
+
+  <!-- Terminal window -->
+  <rect x="1" y="1" width="858" height="410" rx="12" fill="#111317" stroke="#2a2f3a" stroke-width="1.5"/>
+  <path d="M1.75 13 C1.75 6.8 6.8 1.75 13 1.75 L847 1.75 C853.2 1.75 858.25 6.8 858.25 13 L858.25 38 L1.75 38 Z" fill="#181c23"/>
+  <line x1="1" y1="38" x2="859" y2="38" stroke="#2a2f3a" stroke-width="1"/>
+  <circle cx="22" cy="20" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="20" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="20" r="5.5" fill="#27c93f"/>
+  <text x="430" y="24" text-anchor="middle" class="title">ctxbudget — terminal demo</text>
+
+  <!-- Command 1: bloated-repo -->
+  <text x="24" y="68" class="mono"><tspan fill="#60a5fa">$</tspan><tspan fill="#f3f4f6"> python ctxbudget.py examples/bloated-repo</tspan></text>
+  <text x="24" y="92" class="mono" fill="#d1d5db">ctxbudget -- examples/bloated-repo  (limit: 4,000/file, 8,000 total)</text>
+
+  <text x="24" y="124" class="mono"><tspan fill="#9ca3af">  </tspan><tspan fill="#f87171">[████████████████████]</tspan><tspan fill="#e5e7eb">   5,795 tok  </tspan><tspan fill="#f87171">OVER</tspan><tspan fill="#f3f4f6">  _index.md  (+1,795 over 4,000)</tspan></text>
+  <text x="24" y="148" class="mono"><tspan fill="#9ca3af">  </tspan><tspan fill="#4ade80">[██████████████░░░░░░]</tspan><tspan fill="#e5e7eb">   2,865 tok  </tspan><tspan fill="#4ade80">OK  </tspan><tspan fill="#f3f4f6">  AGENTS.md</tspan></text>
+  <text x="24" y="172" class="mono"><tspan fill="#9ca3af">  </tspan><tspan fill="#4ade80">[██████░░░░░░░░░░░░░░]</tspan><tspan fill="#e5e7eb">   1,209 tok  </tspan><tspan fill="#4ade80">OK  </tspan><tspan fill="#f3f4f6">  skills/deploy/SKILL.md</tspan></text>
+
+  <text x="24" y="204" class="mono"><tspan fill="#f3f4f6">TOTAL  </tspan><tspan fill="#f87171">[████████████████████]</tspan><tspan fill="#e5e7eb">  9,869 / 8,000 tok  </tspan><tspan fill="#f87171">OVER</tspan><tspan fill="#fca5a5"> (+1,869)</tspan></text>
+  <rect x="780" y="189" width="56" height="20" rx="4" fill="#3f1d1d" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="808" y="203" text-anchor="middle" class="small" fill="#fca5a5">exit 1</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="230" x2="836" y2="230" stroke="#252a34" stroke-width="1"/>
+
+  <!-- Command 2: lean-repo -->
+  <text x="24" y="260" class="mono"><tspan fill="#60a5fa">$</tspan><tspan fill="#f3f4f6"> python ctxbudget.py examples/lean-repo</tspan></text>
+  <text x="24" y="284" class="mono" fill="#d1d5db">ctxbudget -- examples/lean-repo  (limit: 4,000/file, 8,000 total)</text>
+
+  <text x="24" y="314" class="mono"><tspan fill="#9ca3af">  </tspan><tspan fill="#4ade80">[░░░░░░░░░░░░░░░░░░░░]</tspan><tspan fill="#e5e7eb">      59 tok  </tspan><tspan fill="#4ade80">OK  </tspan><tspan fill="#f3f4f6">  _index.md</tspan></text>
+  <text x="24" y="338" class="mono"><tspan fill="#9ca3af">  </tspan><tspan fill="#4ade80">[░░░░░░░░░░░░░░░░░░░░]</tspan><tspan fill="#e5e7eb">      42 tok  </tspan><tspan fill="#4ade80">OK  </tspan><tspan fill="#f3f4f6">  skills/deploy/SKILL.md</tspan></text>
+  <text x="24" y="362" class="mono"><tspan fill="#9ca3af">  </tspan><tspan fill="#4ade80">[░░░░░░░░░░░░░░░░░░░░]</tspan><tspan fill="#e5e7eb">      38 tok  </tspan><tspan fill="#4ade80">OK  </tspan><tspan fill="#f3f4f6">  AGENTS.md</tspan></text>
+
+  <text x="24" y="392" class="mono"><tspan fill="#f3f4f6">TOTAL  </tspan><tspan fill="#4ade80">[░░░░░░░░░░░░░░░░░░░░]</tspan><tspan fill="#e5e7eb">  139 / 8,000 tok  </tspan><tspan fill="#4ade80">OK</tspan></text>
+  <rect x="780" y="377" width="56" height="20" rx="4" fill="#143321" stroke="#166534" stroke-width="1"/>
+  <text x="808" y="391" text-anchor="middle" class="small" fill="#86efac">exit 0</text>
+</svg>
